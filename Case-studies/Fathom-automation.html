@@ -1,0 +1,451 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Fathom-to-Notion automation case study by Tombra Dango. A paid automation project using Make, Zapier, Python and webhooks.">
+<title>Fathom to Notion Automation | Tombra Dango</title>
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #0c0912;
+  color: #f5f1fa;
+  font-family: Inter, Arial, sans-serif;
+  line-height: 1.75;
+}
+
+a { color: #b99cff; text-decoration: none; }
+
+.container {
+  width: min(900px, 90%);
+  margin: auto;
+}
+
+nav {
+  padding: 24px 0;
+  border-bottom: 1px solid #30253c;
+  display: flex;
+  justify-content: space-between;
+}
+
+.logo { color: white; font-size: 19px; font-weight: 800; }
+.logo span { color: #ad8cf4; }
+
+.back { font-size: 13px; }
+
+.hero { padding: 85px 0 55px; }
+
+.eyebrow {
+  color: #b99cff;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-size: clamp(35px, 7vw, 58px);
+  line-height: 1.15;
+  letter-spacing: -2px;
+  margin-bottom: 22px;
+}
+
+.hero p, .intro {
+  color: #b8afc4;
+  font-size: 16px;
+  max-width: 700px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 25px;
+}
+
+.tag {
+  background: #292037;
+  color: #cdb9f5;
+  border: 1px solid #443458;
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-size: 11px;
+}
+
+section {
+  padding: 43px 0;
+  border-top: 1px solid #30253c;
+}
+
+.label {
+  color: #ad8cf4;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: 27px;
+  margin-bottom: 17px;
+  letter-spacing: -1px;
+}
+
+h3 { font-size: 17px; margin-bottom: 10px; }
+
+p { color: #b8afc4; margin-bottom: 15px; }
+
+ul { padding-left: 21px; color: #b8afc4; }
+li { margin-bottom: 9px; }
+
+.panel {
+  background: #17121f;
+  border: 1px solid #382b46;
+  border-radius: 12px;
+  padding: 25px;
+  margin-top: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.flow-item {
+  background: #21182e;
+  border: 1px solid #49365d;
+  border-radius: 8px;
+  padding: 13px;
+  text-align: center;
+  flex: 1 1 125px;
+  font-size: 13px;
+}
+
+.arrow { color: #ad8cf4; font-size: 20px; }
+
+.screenshot {
+  min-height: 190px;
+  background: #110d18;
+  border: 1px dashed #665080;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.screenshot p { font-size: 13px; margin: 0; }
+
+.note {
+  border-left: 3px solid #a78bfa;
+  padding: 12px 18px;
+  background: #191321;
+  margin: 20px 0;
+}
+
+footer {
+  border-top: 1px solid #30253c;
+  padding: 30px 0;
+  color: #82788f;
+  font-size: 12px;
+  margin-top: 35px;
+}
+
+@media(max-width: 600px) {
+  .grid { grid-template-columns: 1fr; }
+  .hero { padding-top: 60px; }
+  .flow { flex-direction: column; }
+  .flow-item { width: 100%; }
+  .arrow { transform: rotate(90deg); }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<nav>
+  <a href="../index.html" class="logo">TOMBRA<span>.</span></a>
+  <a href="../index.html" class="back">← Back to portfolio</a>
+</nav>
+
+<header class="hero">
+  <div class="eyebrow">Case Study / Automation Engineering</div>
+
+  <h1>Fathom-to-Notion Meeting Automation</h1>
+
+  <p>
+    Designing automated meeting transcript workflows that
+    eliminate manual data transfer, clean transcript information
+    and preserve complete meeting records in Notion.
+  </p>
+
+  <div class="tags">
+    <span class="tag">Make.com</span>
+    <span class="tag">Zapier</span>
+    <span class="tag">Python</span>
+    <span class="tag">Webhooks</span>
+    <span class="tag">Notion API</span>
+  </div>
+</header>
+
+<section>
+  <div class="label">01 / Project Overview</div>
+  <h2>About the project</h2>
+
+  <p>
+    This was a paid automation project developed to connect
+    Fathom meeting transcripts with Notion. The objective was
+    to remove repetitive manual work involved in transferring
+    meeting records and preparing transcript content.
+  </p>
+
+  <div class="grid">
+    <div class="panel">
+      <h3>Project type</h3>
+      <p>Paid client implementation</p>
+    </div>
+    <div class="panel">
+      <h3>Implementation</h3>
+      <p>Make and Zapier</p>
+    </div>
+    <div class="panel">
+      <h3>Current status</h3>
+      <p>Still in use by clients</p>
+    </div>
+    <div class="panel">
+      <h3>Primary outcome</h3>
+      <p>Automated transcript processing and storage</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="label">02 / The Problem</div>
+  <h2>What needed to be solved?</h2>
+
+  <p>
+    Meeting transcripts were available in Fathom, but getting
+    them into Notion in a clean and usable format required
+    additional manual handling.
+  </p>
+
+  <ul>
+    <li>Meeting transcripts needed to be transferred into Notion.</li>
+    <li>Unnecessary timestamps and email information needed to be removed.</li>
+    <li>The complete transcript needed to be preserved rather than replaced with a summary.</li>
+    <li>Incoming meeting events needed reliable processing.</li>
+    <li>Processing failures needed a way to trigger retries and notifications.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="label">03 / The Solution</div>
+  <h2>Automating the entire transfer process</h2>
+
+  <p>
+    I developed webhook-triggered integrations using Make and
+    Python, with a separate Zapier implementation for another
+    client. Python handled deterministic transcript
+    transformation before the content was sent to Notion.
+  </p>
+
+  <div class="panel">
+    <h3>Workflow architecture</h3>
+
+    <div class="flow">
+      <div class="flow-item">Fathom<br>Meeting transcript</div>
+      <span class="arrow">→</span>
+      <div class="flow-item">Webhook<br>Incoming event</div>
+      <span class="arrow">→</span>
+      <div class="flow-item">Python<br>Data processing</div>
+      <span class="arrow">→</span>
+      <div class="flow-item">Notion API<br>Transcript storage</div>
+    </div>
+
+    <p style="font-size:12px">
+      Simplified representation of the integration architecture.
+      The automation platform handles the workflow orchestration.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="label">04 / Technical Implementation</div>
+  <h2>How it was engineered</h2>
+
+  <div class="panel">
+    <h3>Webhook integration</h3>
+    <p>
+      Configured webhook-triggered processing to receive
+      meeting data from Fathom and initiate the automation.
+      The implementation supports multiple incoming meeting events.
+    </p>
+  </div>
+
+  <div class="panel">
+    <h3>Python data transformation</h3>
+    <p>
+      Used Python code within the Make workflow to clean
+      transcript data. This included removing start timestamps
+      and email information while preserving the actual
+      transcript content.
+    </p>
+  </div>
+
+  <div class="panel">
+    <h3>Notion API integration</h3>
+    <p>
+      Processed transcript content was transferred into Notion,
+      creating a structured destination for complete meeting records.
+    </p>
+  </div>
+
+  <div class="panel">
+    <h3>Error handling and reliability</h3>
+    <p>
+      Implemented error handling with retry attempts.
+      When processing continued to fail, the workflow
+      triggered a notification for further attention.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="label">05 / Platform Implementations</div>
+  <h2>Make and Zapier</h2>
+
+  <div class="grid">
+    <div class="panel">
+      <h3>Make implementation</h3>
+      <p>
+        Webhook-triggered automation with Python-based
+        data processing, Notion integration and error handling.
+      </p>
+      <span class="tag">Make.com</span>
+    </div>
+
+    <div class="panel">
+      <h3>Zapier implementation</h3>
+      <p>
+        Adapted the automation concept for a separate client
+        using Zapier, extending the solution to another
+        automation platform.
+      </p>
+      <span class="tag">Zapier</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="label">06 / Technical Evidence</div>
+  <h2>Implementation screenshots</h2>
+
+  <p>
+    The following sections are reserved for genuine screenshots
+    of the implemented workflows and their results.
+  </p>
+
+  <div class="screenshot">
+    <p>
+      <strong>Make workflow screenshot</strong><br>
+      Add a screenshot showing the webhook, Python processing
+      and Notion integration.
+    </p>
+  </div>
+
+  <div class="screenshot">
+    <p>
+      <strong>Python processing screenshot</strong><br>
+      Add a screenshot of the data transformation code.
+    </p>
+  </div>
+
+  <div class="screenshot">
+    <p>
+      <strong>Zapier workflow screenshot</strong><br>
+      Add a screenshot of the Zapier implementation.
+    </p>
+  </div>
+
+  <div class="screenshot">
+    <p>
+      <strong>Notion output screenshot</strong><br>
+      Add a screenshot showing the resulting transcript
+      stored in Notion. Hide any confidential client information.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="label">07 / Results and Business Value</div>
+  <h2>What the system delivers</h2>
+
+  <ul>
+    <li>Reduces manual transcript transfer and preparation.</li>
+    <li>Preserves full meeting transcripts in Notion.</li>
+    <li>Removes unnecessary transcript metadata.</li>
+    <li>Supports automated processing of multiple meeting events.</li>
+    <li>Includes retry handling and failure notifications.</li>
+    <li>Provides implementations across two automation platforms.</li>
+  </ul>
+
+  <div class="note">
+    The solution remains in use by clients. No unverified
+    time-saving or performance figures are claimed.
+  </div>
+</section>
+
+<section>
+  <div class="label">08 / Skills Demonstrated</div>
+  <h2>Engineering capabilities</h2>
+
+  <div class="tags">
+    <span class="tag">Workflow Architecture</span>
+    <span class="tag">API Integration</span>
+    <span class="tag">Webhook Engineering</span>
+    <span class="tag">Python</span>
+    <span class="tag">Data Transformation</span>
+    <span class="tag">Error Handling</span>
+    <span class="tag">Automation Reliability</span>
+    <span class="tag">SaaS Integration</span>
+  </div>
+</section>
+
+<section>
+  <div class="label">09 / About the Engineer</div>
+  <h2>Built by Tombra Dango</h2>
+
+  <p>
+    I design and develop business automation systems,
+    integrations and AI-powered solutions. My approach
+    combines operational problem-solving with technical
+    implementation to create systems that deliver practical
+    business value.
+  </p>
+
+  <a href="../index.html">← Return to portfolio</a>
+</section>
+
+<footer>
+  © 2026 Tombra Dango · AI Automation Engineer
+</footer>
+
+</div>
+</body>
+</html>
