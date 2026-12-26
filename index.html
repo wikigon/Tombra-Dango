@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tombra Dango — AI Automation Engineer building intelligent business systems, integrations and automation infrastructure.">
+  <title>Tombra Dango | AI Automation Engineer</title>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #0c0912;
+      color: #f5f1fa;
+      font-family: Inter, Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1080px, 90%);
+      margin: auto;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 0;
+      border-bottom: 1px solid #282032;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+
+    .logo span { color: #a78bfa; }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      font-size: 13px;
+      color: #bdb4c9;
+    }
+
+    .hero {
+      padding: 115px 0 100px;
+      max-width: 790px;
+    }
+
+    .eyebrow {
+      color: #b69aff;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.1;
+      letter-spacing: -3px;
+      margin-bottom: 25px;
+    }
+
+    h1 span {
+      color: #ae91fa;
+    }
+
+    .hero p {
+      color: #b9b0c5;
+      font-size: 17px;
+      max-width: 620px;
+      margin-bottom: 32px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #9975e8;
+      color: white;
+      padding: 13px 23px;
+      border-radius: 7px;
+      font-weight: 600;
+      margin-right: 10px;
+      font-size: 13px;
+      transition: .25s;
+    }
+
+    .button:hover {
+      background: #b49aff;
+      transform: translateY(-3px);
+    }
+
+    .button.secondary {
+      background: transparent;
+      border: 1px solid #55446d;
+    }
+
+    section { padding: 65px 0; }
+
+    .section-label {
+      color: #a98be8;
+      font-size: 11px;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-bottom: 16px;
+      letter-spacing: -1px;
+    }
+
+    .section-intro {
+      color: #aaa0b6;
+      max-width: 650px;
+      margin-bottom: 35px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      background: #17121f;
+      border: 1px solid #30253c;
+      padding: 27px;
+      border-radius: 12px;
+      transition: .25s;
+    }
+
+    .card:hover {
+      border-color: #9876d8;
+      transform: translateY(-4px);
+    }
+
+    .card h3 {
+      font-size: 18px;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #aaa0b6;
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      background: #292037;
+      color: #c9b6f3;
+      padding: 5px 10px;
+      border-radius: 5px;
+      font-size: 11px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill {
+      border: 1px solid #392c48;
+      background: #17121f;
+      padding: 12px 17px;
+      border-radius: 7px;
+      color: #d3c9df;
+      font-size: 13px;
+    }
+
+    .contact {
+      background: #17121f;
+      border: 1px solid #30253c;
+      padding: 40px;
+      border-radius: 14px;
+    }
+
+    footer {
+      border-top: 1px solid #282032;
+      padding: 25px 0;
+      color: #82788f;
+      font-size: 12px;
+      margin-top: 70px;
+    }
+
+    @media(max-width: 650px) {
+      .nav-links { gap: 12px; font-size: 11px; }
+      .grid { grid-template-columns: 1fr; }
+      .hero { padding: 85px 0 65px; }
+      h1 { letter-spacing: -2px; }
+      .contact { padding: 25px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <nav>
+      <a href="#" class="logo">TOMBRA<span>.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="eyebrow">AI Automation Engineer</div>
+
+      <h1>
+        Building intelligent
+        <span>business systems.</span>
+      </h1>
+
+      <p>
+        I design and develop automation systems, API integrations
+        and AI-powered solutions that help businesses improve
+        operations, reduce repetitive work and build better processes.
+      </p>
+
+      <a href="#projects" class="button">Explore my work</a>
+      <a href="#contact" class="button secondary">Get in touch</a>
+    </header>
+
+    <section id="about">
+      <div class="section-label">01 / About</div>
+      <h2>Engineering solutions for business problems.</h2>
+      <p class="section-intro">
+        My approach combines business process understanding,
+        automation architecture and technical implementation.
+        I focus on identifying operational bottlenecks and building
+        practical systems that solve them.
+      </p>
+    </section>
+
+    <section id="projects">
+      <div class="section-label">02 / Selected work</div>
+      <h2>Case studies & projects</h2>
+      <p class="section-intro">
+        Practical automation and integration systems built
+        to address real business requirements.
+      </p>
+
+      <div class="grid">
+
+        <article class="card">
+          <h3>Fathom-to-Notion Automation</h3>
+          <p>
+            Automated meeting transcript processing using
+            webhooks, Python data transformation and Notion API
+            integration, including error handling and retries.
+          </p>
+          <div class="tags">
+            <span class="tag">Make</span>
+            <span class="tag">Python</span>
+            <span class="tag">Webhooks</span>
+            <span class="tag">Notion API</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Automated Invoice Processing</h3>
+          <p>
+            An automation project designed to reduce manual
+            invoice data extraction and processing.
+          </p>
+          <div class="tags">
+            <span class="tag">Automation</span>
+            <span class="tag">Data Processing</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Client Onboarding Automation</h3>
+          <p>
+            Automated client creation and onboarding workflows
+            triggered by form submissions and connected to CRM systems.
+          </p>
+          <div class="tags">
+            <span class="tag">n8n</span>
+            <span class="tag">CRM</span>
+            <span class="tag">Webhooks</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>AI-Powered Business Systems</h3>
+          <p>
+            Exploring intelligent workflows, AI agents,
+            knowledge retrieval and business process automation.
+          </p>
+          <div class="tags">
+            <span class="tag">AI</span>
+            <span class="tag">n8n</span>
+            <span class="tag">OpenAI</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="section-label">03 / Technical capabilities</div>
+      <h2>Tools & technologies</h2>
+      <div class="skills">
+        <span class="skill">Make.com</span>
+        <span class="skill">n8n</span>
+        <span class="skill">Python</span>
+        <span class="skill">REST APIs</span>
+        <span class="skill">Webhooks</span>
+        <span class="skill">HubSpot</span>
+        <span class="skill">GoHighLevel</span>
+        <span class="skill">Notion</span>
+        <span class="skill">Google Workspace</span>
+        <span class="skill">OpenAI</span>
+        <span class="skill">AI Agents</span>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact">
+        <div class="section-label">04 / Contact</div>
+        <h2>Have an operational challenge?</h2>
+        <p class="section-intro">
+          I'm open to freelance projects, technical collaborations
+          and opportunities to build intelligent business systems.
+        </p>
+
+        <a href="https://github.com/Tom" class="button">
+          GitHub Profile
+        </a>
+        <a href="mailto:YOUR_EMAIL_HERE" class="button secondary">
+          Email Me
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Tombra Dango. Built with purpose.
+    </footer>
+
+  </div>
+</body>
+</html>
