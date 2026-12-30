@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tombra Dango — AI Automation Engineer. Background, approach and philosophy behind building intelligent business systems.">
+  <title>About | Tombra Dango</title>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #0c0912;
+      color: #f5f1fa;
+      font-family: Inter, Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1080px, 90%);
+      margin: auto;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 0;
+      border-bottom: 1px solid #282032;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+
+    .logo span { color: #a78bfa; }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      font-size: 13px;
+      color: #bdb4c9;
+    }
+
+    .nav-links a.active { color: #a78bfa; }
+    .nav-links a:hover { color: #f5f1fa; }
+
+    /* ---------- Page header ---------- */
+
+    .page-header {
+      padding: 90px 0 60px;
+      max-width: 790px;
+    }
+
+    .eyebrow {
+      color: #b69aff;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 6vw, 62px);
+      line-height: 1.1;
+      letter-spacing: -3px;
+      margin-bottom: 22px;
+    }
+
+    h1 span { color: #ae91fa; }
+
+    .page-header p {
+      color: #b9b0c5;
+      font-size: 17px;
+      max-width: 620px;
+    }
+
+    /* ---------- Sections ---------- */
+
+    section { padding: 55px 0; }
+
+    .section-label {
+      color: #a98be8;
+      font-size: 11px;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      font-size: 30px;
+      margin-bottom: 16px;
+      letter-spacing: -1px;
+    }
+
+    .section-intro {
+      color: #aaa0b6;
+      max-width: 650px;
+      margin-bottom: 35px;
+      font-size: 16px;
+    }
+
+    /* ---------- Two-column intro ---------- */
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .intro-grid p {
+      color: #b9b0c5;
+      font-size: 15px;
+      margin-bottom: 16px;
+    }
+
+    .intro-grid p:last-child { margin-bottom: 0; }
+
+    .avatar-card {
+      background: #17121f;
+      border: 1px solid #30253c;
+      border-radius: 14px;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #9975e8, #5b3fa0);
+      margin: 0 auto 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 40px;
+      font-weight: 800;
+      color: white;
+      letter-spacing: -2px;
+    }
+
+    .avatar-name {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .avatar-role {
+      color: #a98be8;
+      font-size: 12px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .avatar-meta {
+      border-top: 1px solid #282032;
+      padding-top: 18px;
+      text-align: left;
+    }
+
+    .avatar-meta div {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      padding: 6px 0;
+      color: #aaa0b6;
+    }
+
+    .avatar-meta span:last-child { color: #f5f1fa; }
+
+    /* ---------- Approach cards ---------- */
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      background: #17121f;
+      border: 1px solid #30253c;
+      padding: 27px;
+      border-radius: 12px;
+      transition: .25s;
+    }
+
+    .card:hover {
+      border-color: #9876d8;
+      transform: translateY(-4px);
+    }
+
+    .card-icon {
+      color: #9975e8;
+      font-size: 22px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      font-size: 17px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #aaa0b6;
+      font-size: 14px;
+    }
+
+    /* ---------- Timeline ---------- */
+
+    .timeline {
+      border-left: 2px solid #30253c;
+      padding-left: 28px;
+      margin-top: 10px;
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-bottom: 32px;
+    }
+
+    .timeline-item:last-child { padding-bottom: 0; }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -35px;
+      top: 4px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #9975e8;
+      border: 2px solid #0c0912;
+    }
+
+    .timeline-date {
+      color: #a98be8;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .timeline-item h3 {
+      font-size: 17px;
+      margin-bottom: 6px;
+    }
+
+    .timeline-item p {
+      color: #aaa0b6;
+      font-size: 14px;
+      max-width: 560px;
+    }
+
+    /* ---------- Currently learning ---------- */
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill {
+      border: 1px solid #392c48;
+      background: #17121f;
+      padding: 12px 17px;
+      border-radius: 7px;
+      color: #d3c9df;
+      font-size: 13px;
+    }
+
+    /* ---------- Values list ---------- */
+
+    .values {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .value {
+      background: #17121f;
+      border: 1px solid #30253c;
+      padding: 24px;
+      border-radius: 12px;
+    }
+
+    .value-num {
+      color: #9975e8;
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    .value h3 {
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+
+    .value p {
+      color: #aaa0b6;
+      font-size: 13px;
+    }
+
+    /* ---------- CTA ---------- */
+
+    .cta {
+      background: #17121f;
+      border: 1px solid #30253c;
+      padding: 40px;
+      border-radius: 14px;
+      margin: 70px 0 0;
+      text-align: center;
+    }
+
+    .cta h2 {
+      font-size: 28px;
+      letter-spacing: -1px;
+      margin-bottom: 12px;
+    }
+
+    .cta p {
+      color: #aaa0b6;
+      max-width: 520px;
+      margin: 0 auto 26px;
+      font-size: 15px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #9975e8;
+      color: white;
+      padding: 11px 20px;
+      border-radius: 7px;
+      font-weight: 600;
+      font-size: 13px;
+      transition: .25s;
+      margin: 0 5px;
+    }
+
+    .button:hover {
+      background: #b49aff;
+      transform: translateY(-3px);
+    }
+
+    .button.secondary {
+      background: transparent;
+      border: 1px solid #55446d;
+    }
+
+    .button.secondary:hover {
+      border-color: #9975e8;
+    }
+
+    footer {
+      border-top: 1px solid #282032;
+      padding: 25px 0;
+      color: #82788f;
+      font-size: 12px;
+      margin-top: 70px;
+    }
+
+    @media(max-width: 650px) {
+      .nav-links { gap: 12px; font-size: 11px; }
+      .intro-grid { grid-template-columns: 1fr; gap: 28px; }
+      .grid { grid-template-columns: 1fr; }
+      .values { grid-template-columns: 1fr; }
+      .page-header { padding: 65px 0 40px; }
+      h1 { letter-spacing: -2px; }
+      section { padding: 40px 0; }
+      .cta { padding: 28px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <nav>
+      <a href="index.html" class="logo">TOMBRA<span>.</span></a>
+      <div class="nav-links">
+        <a href="about.html" class="active">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <header class="page-header">
+      <div class="eyebrow">01 / About</div>
+      <h1>
+        Engineering solutions for
+        <span>business problems.</span>
+      </h1>
+      <p>
+        I'm Tombra Dango — an AI Automation Engineer who combines business
+        process understanding with technical implementation to build
+        systems that actually make operations better.
+      </p>
+    </header>
+
+    <!-- ============================================================ -->
+    <!-- STORY                                                        -->
+    <!-- ============================================================ -->
+    <section id="story">
+      <div class="section-label">The short version</div>
+      <h2>Who I am, and how I got here</h2>
+
+      <div class="intro-grid">
+        <div>
+          <p>
+            I started out curious about how businesses actually run —
+            where the bottlenecks hide, and why so much of the work
+            that matters is still done by hand.
+          </p>
+          <p>
+            That curiosity turned into a focus on automation: designing
+            systems that connect the tools a business already uses,
+            remove repetitive work, and make processes more reliable.
+          </p>
+          <p>
+            Today I build webhook pipelines, API integrations, and
+            AI-powered workflows that sit quietly in the background and
+            keep operations moving.
+          </p>
+          <p>
+            I care about systems that are understandable, maintainable,
+            and honest about what they do — not clever for the sake of
+            being clever.
+          </p>
+        </div>
+
+        <div class="avatar-card">
+          <div class="avatar">TD</div>
+          <div class="avatar-name">Tombra Dango</div>
+          <div class="avatar-role">AI Automation Engineer</div>
+          <div class="avatar-meta">
+            <div><span>Focus</span><span>Automation &amp; AI</span></div>
+            <div><span>Stack</span><span>n8n · Make · Python</span></div>
+            <div><span>Based</span><span>Remote</span></div>
+            <div><span>Status</span><span>Open to work</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- APPROACH                                                     -->
+    <!-- ============================================================ -->
+    <section id="approach">
+      <div class="section-label">02 / Approach</div>
+      <h2>How I work</h2>
+      <p class="section-intro">
+        Every engagement starts with understanding the problem before
+        touching a tool. The technical part is usually the easy part.
+      </p>
+
+      <div class="grid">
+
+        <div class="card">
+          <div class="card-icon">◈</div>
+          <h3>Process first, tools second</h3>
+          <p>
+            I map the workflow before picking a platform. The right
+            automation tool depends on the process, not the other way
+            around.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">◈</div>
+          <h3>Reliability over cleverness</h3>
+          <p>
+            Retries, idempotency, and clear error paths matter more
+            than a clever one-liner. Systems should fail loudly and
+            recover cleanly.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">◈</div>
+          <h3>Built to be handed over</h3>
+          <p>
+            Documentation, clear naming, and sensible structure — so
+            the team that inherits the system can actually maintain it.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">◈</div>
+          <h3>Measured against outcomes</h3>
+          <p>
+            The goal isn't "an automation" — it's hours saved, errors
+            reduced, or consistency improved. I track those numbers.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- TIMELINE                                                     -->
+    <!-- ============================================================ -->
+    <section id="timeline">
+      <div class="section-label">03 / Journey</div>
+      <h2>The path so far</h2>
+      <p class="section-intro">
+        A brief timeline of how the focus on automation and AI systems
+        developed.
+      </p>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-date">Early</div>
+          <h3>Business process curiosity</h3>
+          <p>
+            Started noticing how much operational work was repetitive,
+            manual, and prone to error — and how much of it could be
+            structured and automated.
+          </p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">Foundation</div>
+          <h3>Automation tooling</h3>
+          <p>
+            Built a working foundation in Make.com and n8n — webhook
+            pipelines, API integrations, and multi-step workflows with
+            real error handling.
+          </p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">Deepening</div>
+          <h3>Python &amp; custom integrations</h3>
+          <p>
+            Moved beyond no-code into Python for data transformation,
+            custom API clients, and scenarios where the platform alone
+            isn't enough.
+          </p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">Now</div>
+          <h3>AI-powered business systems</h3>
+          <p>
+            Exploring retrieval-augmented workflows, AI agents, and
+            orchestration patterns that let automation systems reason
+            over business knowledge.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- VALUES                                                       -->
+    <!-- ============================================================ -->
+    <section id="values">
+      <div class="section-label">04 / Principles</div>
+      <h2>What I care about</h2>
+
+      <div class="values">
+        <div class="value">
+          <div class="value-num">01</div>
+          <h3>Clarity</h3>
+          <p>
+            Systems and communication should be easy to follow.
+            Complexity that isn't necessary is a cost.
+          </p>
+        </div>
+        <div class="value">
+          <div class="value-num">02</div>
+          <h3>Practicality</h3>
+          <p>
+            The right solution is the one that fits the business
+            today and still makes sense in six months.
+          </p>
+        </div>
+        <div class="value">
+          <div class="value-num">03</div>
+          <h3>Ownership</h3>
+          <p>
+            If I build it, I'm responsible for how it behaves in
+            production — including when it breaks.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- CURRENTLY                                                    -->
+    <!-- ============================================================ -->
+    <section id="currently">
+      <div class="section-label">05 / Currently</div>
+      <h2>What I'm working on &amp; learning</h2>
+      <p class="section-intro">
+        A snapshot of the tools and topics getting my attention right now.
+      </p>
+
+      <div class="skills">
+        <span class="skill">Retrieval-augmented workflows</span>
+        <span class="skill">AI agent orchestration</span>
+        <span class="skill">Evaluation &amp; guardrails</span>
+        <span class="skill">n8n advanced patterns</span>
+        <span class="skill">Python async pipelines</span>
+        <span class="skill">Webhook reliability</span>
+        <span class="skill">CRM automation</span>
+        <span class="skill">Claude Code workflows</span>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <h2>Let's build something useful.</h2>
+      <p>
+        If you have an operational challenge that automation or AI
+        could solve, I'd like to hear about it.
+      </p>
+      <a href="contact.html" class="button">Get in touch</a>
+      <a href="projects.html" class="button secondary">See my work</a>
+    </section>
+
+    <footer>
+      © 2026 Tombra Dango. Built with purpose.
+    </footer>
+
+  </div>
+</body>
+</html>
