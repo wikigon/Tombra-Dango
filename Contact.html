@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tombra Dango — AI Automation Engineer. Get in touch about automation projects, integrations and AI-powered business systems.">
+  <title>Contact | Tombra Dango</title>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #0c0912;
+      color: #f5f1fa;
+      font-family: Inter, Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1080px, 90%);
+      margin: auto;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 0;
+      border-bottom: 1px solid #282032;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+
+    .logo span { color: #a78bfa; }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      font-size: 13px;
+      color: #bdb4c9;
+    }
+
+    .nav-links a.active { color: #a78bfa; }
+    .nav-links a:hover { color: #f5f1fa; }
+
+    /* ---------- Page header ---------- */
+
+    .page-header {
+      padding: 90px 0 55px;
+      max-width: 790px;
+    }
+
+    .eyebrow {
+      color: #b69aff;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 6vw, 62px);
+      line-height: 1.1;
+      letter-spacing: -3px;
+      margin-bottom: 22px;
+    }
+
+    h1 span { color: #ae91fa; }
+
+    .page-header p {
+      color: #b9b0c5;
+      font-size: 17px;
+      max-width: 620px;
+    }
+
+    /* ---------- Contact layout ---------- */
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 24px;
+      padding: 40px 0 20px;
+      align-items: start;
+    }
+
+    .panel {
+      background: #17121f;
+      border: 1px solid #30253c;
+      padding: 32px;
+      border-radius: 14px;
+    }
+
+    .panel-label {
+      color: #a98be8;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .panel h2 {
+      font-size: 22px;
+      letter-spacing: -1px;
+      margin-bottom: 18px;
+    }
+
+    /* ---------- Form ---------- */
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    label {
+      display: block;
+      color: #bdb4c9;
+      font-size: 12px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 7px;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      background: #0c0912;
+      border: 1px solid #30253c;
+      color: #f5f1fa;
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 14px;
+      transition: .25s;
+    }
+
+    input:focus,
+    textarea:focus {
+      outline: none;
+      border-color: #9975e8;
+    }
+
+    textarea {
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    button {
+      background: #9975e8;
+      color: white;
+      border: none;
+      padding: 13px 24px;
+      border-radius: 7px;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 13px;
+      cursor: pointer;
+      transition: .25s;
+      width: 100%;
+    }
+
+    button:hover {
+      background: #b49aff;
+      transform: translateY(-2px);
+    }
+
+    /* ---------- Direct channels ---------- */
+
+    .channels {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .channel {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0c0912;
+      border: 1px solid #30253c;
+      padding: 16px 18px;
+      border-radius: 10px;
+      transition: .25s;
+    }
+
+    .channel:hover {
+      border-color: #9876d8;
+      transform: translateY(-2px);
+    }
+
+    .channel-name {
+      color: #bdb4c9;
+      font-size: 12px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 3px;
+    }
+
+    .channel-value {
+      color: #f5f1fa;
+      font-size: 14px;
+      font-weight: 600;
+      word-break: break-all;
+    }
+
+    .channel-arrow {
+      color: #9975e8;
+      font-size: 16px;
+    }
+
+    /* ---------- Availability ---------- */
+
+    .availability {
+      margin-top: 24px;
+      background: #0c0912;
+      border: 1px solid #30253c;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .availability-status {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #a78bfa;
+      box-shadow: 0 0 0 3px rgba(167, 139, 250, .2);
+    }
+
+    .availability-status span {
+      color: #d3c9df;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .availability ul {
+      list-style: none;
+      color: #aaa0b6;
+      font-size: 13px;
+    }
+
+    .availability ul li {
+      position: relative;
+      padding-left: 16px;
+      margin-bottom: 6px;
+    }
+
+    .availability ul li::before {
+      content: "▸";
+      position: absolute;
+      left: 0;
+      color: #9975e8;
+    }
+
+    /* ---------- Response note ---------- */
+
+    .note {
+      color: #82788f;
+      font-size: 12px;
+      margin-top: 14px;
+    }
+
+    /* ---------- CTA ---------- */
+
+    .cta {
+      background: #17121f;
+      border: 1px solid #30253c;
+      padding: 40px;
+      border-radius: 14px;
+      margin: 50px 0 0;
+      text-align: center;
+    }
+
+    .cta h2 {
+      font-size: 28px;
+      letter-spacing: -1px;
+      margin-bottom: 12px;
+    }
+
+    .cta p {
+      color: #aaa0b6;
+      max-width: 520px;
+      margin: 0 auto 26px;
+      font-size: 15px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #9975e8;
+      color: white;
+      padding: 11px 20px;
+      border-radius: 7px;
+      font-weight: 600;
+      font-size: 13px;
+      transition: .25s;
+      margin: 0 5px;
+    }
+
+    .button:hover {
+      background: #b49aff;
+      transform: translateY(-3px);
+    }
+
+    .button.secondary {
+      background: transparent;
+      border: 1px solid #55446d;
+    }
+
+    .button.secondary:hover {
+      border-color: #9975e8;
+    }
+
+    footer {
+      border-top: 1px solid #282032;
+      padding: 25px 0;
+      color: #82788f;
+      font-size: 12px;
+      margin-top: 70px;
+    }
+
+    @media(max-width: 650px) {
+      .nav-links { gap: 12px; font-size: 11px; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .page-header { padding: 65px 0 40px; }
+      h1 { letter-spacing: -2px; }
+      .panel { padding: 24px; }
+      .cta { padding: 28px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <nav>
+      <a href="index.html" class="logo">TOMBRA<span>.</span></a>
+      <div class="nav-links">
+        <a href="about.html">About</a>
+        <a href="Project.html">Projects</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+    </nav>
+
+    <header class="page-header">
+      <div class="eyebrow">04 / Contact</div>
+      <h1>
+        Let's talk about your
+        <span>operational challenge.</span>
+      </h1>
+      <p>
+        Whether it's a single automation, a full system build, or a
+        question about how something could work — I'd like to hear
+        about it.
+      </p>
+    </header>
+
+    <section class="contact-grid">
+
+      <!-- ============================================================ -->
+      <!-- FORM                                                         -->
+      <!-- ============================================================ -->
+      <div class="panel">
+        <div class="panel-label">Send a message</div>
+        <h2>Tell me about the project</h2>
+
+        <!--
+          FORMSPREE SETUP:
+          Replace YOUR_FORM_ID with the ID from formspree.io
+          e.g. action="https://formspree.io/f/xbjvqkzp"
+        -->
+        <form action="https://formspree.io/f/xoewbvbn" method="POST">
+
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required placeholder="Your name">
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="you@company.com">
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" required placeholder="Automation project enquiry">
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required placeholder="Describe the workflow, the bottleneck, or the outcome you're looking for."></textarea>
+          </div>
+
+          <button type="submit">Send message</button>
+        </form>
+
+        <p class="note">
+          I usually respond within 1–2 business days.
+        </p>
+      </div>
+
+      <!-- ============================================================ -->
+      <!-- DIRECT CHANNELS                                              -->
+      <!-- ============================================================ -->
+      <div>
+        <div class="panel">
+          <div class="panel-label">Direct channels</div>
+          <h2>Reach me elsewhere</h2>
+
+          <div class="channels">
+
+            <a href="mailto:tombradango@gmail.com" class="channel">
+              <div>
+                <div class="channel-name">Email</div>
+                <div class="channel-value">tombradango@gmail.com</div>
+              </div>
+              <span class="channel-arrow">→</span>
+            </a>
+
+            <a href="https://github.com/Wikigon/" class="channel" target="_blank" rel="noopener">
+              <div>
+                <div class="channel-name">GitHub</div>
+                <div class="channel-value">github.com/TombraDango</div>
+              </div>
+              <span class="channel-arrow">→</span>
+            </a>
+
+            <!-- Add these when ready:
+            <a href="https://linkedin.com/in/YOUR_HANDLE" class="channel" target="_blank" rel="noopener">
+              <div>
+                <div class="channel-name">LinkedIn</div>
+                <div class="channel-value">linkedin.com/in/YOUR_HANDLE</div>
+              </div>
+              <span class="channel-arrow">→</span>
+            </a>
+
+            <a href="https://x.com/YOUR_HANDLE" class="channel" target="_blank" rel="noopener">
+              <div>
+                <div class="channel-name">X / Twitter</div>
+                <div class="channel-value">@YOUR_HANDLE</div>
+              </div>
+              <span class="channel-arrow">→</span>
+            </a>
+            -->
+
+          </div>
+
+          <div class="availability">
+            <div class="availability-status">
+              <span class="status-dot"></span>
+              <span>Open to work</span>
+            </div>
+            <ul>
+              <li>Freelance automation projects</li>
+              <li>Technical collaborations</li>
+              <li>Full-time opportunities</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <h2>Not sure where to start?</h2>
+      <p>
+        Take a look at the case studies — they show the kinds of
+        problems I typically work on.
+      </p>
+      <a href="projects.html" class="button">View projects</a>
+      <a href="about.html" class="button secondary">About me</a>
+    </section>
+
+    <footer>
+      © 2026 Tombra Dango. Built with purpose.
+    </footer>
+
+  </div>
+</body>
+</html>
